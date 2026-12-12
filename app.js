@@ -77,7 +77,7 @@
       h('section', { class: 'hero' },
         h('p', { class: 'eyebrow' }, 'Companion to the handbook'),
         h('h1', null, 'Closing the Gap: practice for new technology project managers'),
-        h('p', { class: 'lede' }, 'Reading about communication is not the same as being able to do it. Each section of the handbook has a short set of exercises that make you ', h('b', null, 'predict'), ', ', h('b', null, 'practise'), ' and ', h('b', null, 'recall'), ' the ideas, then a review deck that brings them back just before you would forget them.'),
+        h('p', { class: 'lede' }, 'Reading about communication is not the same as being able to do it. Each section of the handbook has a short set of exercises that make you ', h('b', null, 'predict'), ', ', h('b', null, 'practice'), ' and ', h('b', null, 'recall'), ' the ideas, then a review deck that brings them back just before you would forget them.'),
         h('div', { class: 'hero-stats' }, h('span', null, done + ' of ' + total + ' exercises done'), h('span', null, dueCount() + ' review cards due'))
       ),
       h('div', { class: 'grid' }, D.sections.map((s) => sectionCard(s))),
@@ -526,7 +526,7 @@
           ? 'You worked through ' + total + ' card' + (total === 1 ? '' : 's') + '. Come back tomorrow: spacing your review is what makes it stick.'
           : 'All caught up' + (upcoming ? '. Your next card is due ' + whenText(cardState(upcoming.id).due) + '.' : '.')),
         h('div', { class: 'row' },
-          h('button', { class: 'btn', onclick() { queue = shuffle(D.cards.filter((c) => !filter || c.s === filter)); seen = 0; next(); } }, 'Practise all cards anyway'),
+          h('button', { class: 'btn', onclick() { queue = shuffle(D.cards.filter((c) => !filter || c.s === filter)); seen = 0; next(); } }, 'Practice all cards anyway'),
           h('a', { class: 'btn primary', href: '#/' }, 'Back to sections'))));
     };
     next();
